@@ -1,5 +1,16 @@
 export const mfConfig = {
-  name: "home_app",
-  exposes: {},
-  shared: ["react", "react-dom"],
+	name: 'home_app',
+	exposes: {},
+	remotes: {
+		pdp: 'pdp@http://localhost:3001/remoteEntry.js',
+	},
+	shared: {
+		react: {
+			singleton: true,
+		},
+		'react-dom': {
+			singleton: true,
+		},
+	},
+	dts: false,
 };
