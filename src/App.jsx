@@ -10,6 +10,6 @@ const App = () => (
 	</BrowserRouter>
 );
 
-const root = ReactDOM.createRoot(document.getElementById('app') as HTMLElement);
+const root = ReactDOM.createRoot(document.getElementById('app'));
 
 root.render(<App />);
